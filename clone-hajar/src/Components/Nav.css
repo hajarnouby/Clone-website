@@ -1,0 +1,24 @@
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: baseline;
+}
+button{
+    background: #232020;
+    display: flex;
+width: 7.3575rem;
+height: 2.66438rem;
+padding: 0.8125rem 1.4875rem 0.85188rem 1.5rem;
+justify-content: center;
+align-items: center;
+color: #FFF;
+text-align: center;
+font-family: SansSerif;
+font-size: 0.875rem;
+font-style: normal;
+font-weight: 700;
+line-height: 1.16375rem; /* 133% */
+letter-spacing: 0.03125rem;
+text-transform: uppercase;
+}
