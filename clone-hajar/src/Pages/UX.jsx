@@ -1,5 +1,4 @@
 import React, { Component } from 'react';
-import React, { Component } from 'react';
 import {useParams, userParams} from 'react-router-dom'
 const UX = () => {
 

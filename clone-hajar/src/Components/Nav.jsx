@@ -6,7 +6,7 @@ const Nav = () => {
         <nav>
             <img src={logo} alt="logo"/>
             <button>Contact Us</button>
-\        </nav>
+       </nav>
      );
 }
  

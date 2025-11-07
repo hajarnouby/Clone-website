@@ -2,7 +2,9 @@ nav{
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    align-items: baseline;
+    align-items: center;
+    align-content: center;
+    padding: 20px;
 }
 button{
     background: #232020;
@@ -21,4 +23,7 @@ font-weight: 700;
 line-height: 1.16375rem; /* 133% */
 letter-spacing: 0.03125rem;
 text-transform: uppercase;
+border: none;
+text-wrap: nowrap;
+
 }
